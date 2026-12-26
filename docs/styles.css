@@ -3,6 +3,10 @@
   object-fit: cover !important;
   object-position: center bottom !important;
 }
+.quarto-grid-item img[src*="khoi"] {
+  object-fit: cover !important;
+  object-position: 50% 100% !important;
+}
 .quarto-grid-item img[src*="els"] {
   object-fit: cover !important;
   object-position: 50% 50% !important;
