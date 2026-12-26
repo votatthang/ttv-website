@@ -1,0 +1,14 @@
+---
+title: "Congratulations to Khoi Le for successfully passing his PhD defense!"
+date: "2026-10-10"
+categories: [event]
+image: "/files/images/20261010_khoi graduate.jpeg"
+#css: /custom.css
+#draft: true
+---
+
+![](/files/images/20261010_khoi graduate.jpeg)
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}

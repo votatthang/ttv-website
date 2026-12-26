@@ -2,7 +2,7 @@
 title: "Three team members have delivered talks at EUROCIM 2026!"
 #description: "About new item"
 #author: "News"
-date: "2026-16-04"
+date: "2026-04-16"
 categories: [event]
 image: "/files/images/eurocim26.jpeg"
 #css: /custom.css

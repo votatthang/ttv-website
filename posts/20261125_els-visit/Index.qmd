@@ -1,0 +1,17 @@
+---
+title: "Pr. Els Goetghebeur came to visit the team and gave feedback to our works!"
+date: "2026-11-25"
+categories: [event]
+image: "/files/images/20261125_els visit.jpeg"
+#css: /custom.css
+#draft: true
+---
+We were delighted to welcome Professor Els Goetghebeur to our team. Els is a renowned biostatistician at Ghent University, with expertise in causal inference and statistical methods for clinical and epidemiological research. She was also the former editor in chief of **Statistics in Medicine**. During her visit, we had the opportunity to present our ongoing research, exchange ideas, and receive valuable feedback on our work.
+
+We warmly thank Els for her insightful comments, stimulating scientific discussions, and generous time with our team!
+
+![](/files/images/20261125_els visit.jpeg)
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}

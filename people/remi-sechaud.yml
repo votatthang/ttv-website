@@ -1,0 +1,9 @@
+    - path: https://www.linkedin.com/in/remi-sechaud/
+      image: "/files/profiles/profile7.JPG"
+      title: "Rémi Séchaud"
+#      lastname: "Website"
+#      author: 
+      subtitle: "MSc. Student"
+      categories: [Masters Student] 
+      started: "02/2027"
+      ended: "08/2027"

@@ -14,7 +14,7 @@ about:
   links:
     - icon: sun
       text: Lab
-      href: https://team-epiderme.com 
+      href: https://votatthang.github.io/ttv-website/people.html 
       target: _blank
 #    - icon: globe
 #      text: Uprofile
@@ -55,9 +55,10 @@ listing:   # Comment the listing section and delete corresponding lines in the i
     exclude:
       title: ""
     type: grid
-    max-items: 3
+    grid-columns: 3
+    max-items: 9
 #    image-height: 150px
-    page-size: 3 #set same as max-times to remove the page number setting
+    page-size: 9 #set same as max-times to remove the page number setting
     fields: [image, date, title, subtitle]
     max-description-length: 75
     sort: 
@@ -89,7 +90,7 @@ One important feature of my research is the application of semi-parametric theor
 
 <!-- Delete the following section and delete corresponding lines in the yaml part to remove the recent posts -->
 ## Recent Posts
-Check out the latest &nbsp;[Papers](posts.qmd#category=paper)&nbsp;, &nbsp;[News](posts.qmd#category=news)&nbsp;, &nbsp;[Events](posts.qmd#category=event)&nbsp;, and &nbsp;[More »](/posts.qmd)
+Check out the latest &nbsp;[Papers](posts.qmd#category=paper)&nbsp;, &nbsp;&nbsp;[Events](posts.qmd#category=event)&nbsp;, and &nbsp;[More »](/posts.qmd)
 
 :::{#recent-posts}
 :::

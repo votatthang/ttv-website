@@ -2,7 +2,7 @@
 title: "Our works on aggregate data in causal meta-analysis are accepted at Biometrics and JRSSA!" 
 #description: "About new item" 
 #author: "News" 
-date: "2027-07-08" 
+date: "2026-07-08" 
 categories: [paper] 
 image: "/files/images/biometrics.png" 
 #css: /custom.css #draft: true ---

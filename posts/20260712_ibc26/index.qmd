@@ -2,7 +2,7 @@
 title: "I will deliver a talk on causal meta-mediation analysis at the 2026 International Biometric Conference, Seoul, Korea!"  
 #description: "About new item"  
 #author: "News"  
-date: "2027-07-12"  
+date: "2026-07-12"  
 categories: [event]  
 image: "/files/images/ibc2026.png"  
 #css: /custom.css #draft: true 

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/index.html</loc>
-    <lastmod>2026-01-29T14:48:47.494Z</lastmod>
+    <lastmod>2026-12-26T20:44:15.013Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/publications.html</loc>
-    <lastmod>2026-07-07T19:42:18.787Z</lastmod>
+    <lastmod>2026-12-26T19:04:15.155Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/teaching.html</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/people.html</loc>
-    <lastmod>2026-08-06T07:08:15.900Z</lastmod>
+    <lastmod>2026-12-26T19:34:29.608Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/contact.html</loc>
@@ -62,18 +62,30 @@
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20260707_biom-jrssa/index.html</loc>
-    <lastmod>2026-07-08T08:10:00.076Z</lastmod>
+    <lastmod>2026-12-26T19:55:33.021Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20260712_ibc26/index.html</loc>
-    <lastmod>2026-07-08T08:43:04.705Z</lastmod>
+    <lastmod>2026-12-26T19:58:30.816Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20260718_pcic26/index.html</loc>
-    <lastmod>2026-07-08T08:56:18.385Z</lastmod>
+    <lastmod>2026-12-26T19:54:21.426Z</lastmod>
   </url>
   <url>
     <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20260416_eurocim26/index.html</loc>
-    <lastmod>2026-07-08T08:42:18.236Z</lastmod>
+    <lastmod>2026-12-26T20:01:30.085Z</lastmod>
+  </url>
+  <url>
+    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20261010_khoi-graduate/Index.html</loc>
+    <lastmod>2026-12-26T20:19:45.062Z</lastmod>
+  </url>
+  <url>
+    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20261125_els-visit/Index.html</loc>
+    <lastmod>2026-12-26T20:15:05.679Z</lastmod>
+  </url>
+  <url>
+    <loc>https://drganghe.github.io/quarto-academic-website-template/posts/20261211_Zijun visit/Index.html</loc>
+    <lastmod>2026-12-26T20:36:06.933Z</lastmod>
   </url>
 </urlset>

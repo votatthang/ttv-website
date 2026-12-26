@@ -2,7 +2,7 @@
 title: "My work on optimal transport and generalizability of trial results will be presented at the 2026 Pacific Causal Inference Conference, Tianjin, China!"  
 #description: "About new item"  
 #author: "News"  
-date: "2027-07-18"  
+date: "2026-07-18"  
 categories: [event]  
 image: "/files/images/pcic2026.png"  
 #css: /custom.css #draft: true

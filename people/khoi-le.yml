@@ -1,10 +1,10 @@
-    - path: https://drganghe.github.io/quarto-academic-website-template
+    - path: https://scholar.google.com/citations?user=HcT8WiIAAAAJ&hl=en
       image: "/files/profiles/Khoi.JPG"
       title: "Khoi Le"
       #lastname: "A"
 #      author: 
-      subtitle: "PhD Student"
+      subtitle: "Postdoc <br> Former PhD Student"
 #      date: "2024-03-12"
-      categories: [PhD Student] 
+      categories: [Postdoc] 
       started: "2023"
       ended: "2026"

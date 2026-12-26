@@ -1,1 +1,13 @@
 /* css styles */
+.quarto-grid-item img {
+  object-fit: cover !important;
+  object-position: center bottom !important;
+}
+.quarto-grid-item img[src*="els"] {
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+}
+.quarto-grid-item img[src*="zijun"] {
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+}

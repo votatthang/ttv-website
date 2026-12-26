@@ -1,10 +1,10 @@
-    - path: https://drganghe.github.io/quarto-academic-website-template
+    - path: https://scholar.google.com/citations?user=d9ITgMwAAAAJ&hl=it
       image: "/files/profiles/Enrico.jpg"
       title: "Enrico Roma"
       #lastname: "A"
 #      author: 
       subtitle: "Postdoc"
 #      date: "2024-03-12"
-      categories: [PhD Student] 
+      categories: [Postdoc] 
       started: "2024"
       ended: "2025"

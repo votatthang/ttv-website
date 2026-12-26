@@ -1,0 +1,17 @@
+---
+title: "Dr. Zijun Gao visited our team for a seminar on adaptive clinical trials!"
+date: "2026-12-11"
+categories: [event]
+image: "/files/images/20261211_zijun visit.jpeg"
+#css: /custom.css
+#draft: true
+---
+We were delighted to welcome Dr. Zijun Gao, Assistant Professor at the Marshall School of Business, University of Southern California (USA), to our team for a research seminar entitled **"From Marginal to Conditional Error in Adaptive Clinical Trials."** Zijun received her PhD in Statistics from Stanford University and was previously a research associate at the University of Cambridge. Her research focuses on causal inference, with particular interests in heterogeneous treatment effects, partial identification, and adaptive clinical trials.
+
+We warmly thank Zijun for her insightful presentation and stimulating scientific discussions with our team!
+
+![](/files/images/20261211_zijun visit.jpeg)
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}

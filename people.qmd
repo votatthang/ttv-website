@@ -20,14 +20,13 @@ listing:  #an example of listing external links
     - /people/enrico-roma.yml
     - /people/amine-raffali.yml
     - /people/khoi-le.yml
-    - /people/jonathan-baleke.yml
-    - /people/nicolas-mauffette.yml
     - /people/lam-nguyen.yml
+    - /people/remi-sechaud.yml
 
 - id: lab-alumni
   sort: "lastname asc"
   type: table
-  fields: [image, title, subtitle, started, ended]
+  fields: [title, subtitle, started, ended]
   grid-item-align: center  
   grid-columns: 4
   image-height: 25px
@@ -40,10 +39,8 @@ listing:  #an example of listing external links
 #  sort-ui: true
 #  filter-ui: true
   contents: 
-    - /people/phd-alumni.yml
-    - /people/masters-alumni.yml
-    - /people/undergraduate-alumni.yml
-
+    - /people/jonathan-baleke.yml
+    - /people/nicolas-mauffette.yml
  
 
 page-navigation: false
@@ -55,7 +52,7 @@ format:
     link-external-newwindow: true
 ---
 
-Our current team includes two postdoctoral researchers and two PhD students. This year, we are excited to welcome three master’s students who are joining us for graduate internships.
+Our current team includes three postdoctoral researchers and one PhD student. This year, we are excited to welcome two master’s students who are joining us for graduate internships.
 
 ## Team
 
